@@ -81,8 +81,8 @@ http://localhost:5000
 
 ## 👨‍🎓 Author
 
-Mohan Raj . A
-BCA Final Year 
+-Mohan Raj. A
+-BCA Final Year 
 
 
 
